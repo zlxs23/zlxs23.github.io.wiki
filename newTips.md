@@ -7,6 +7,7 @@
 select * from v$version;
 
 2. vim:
+```snippet
 snippet 适应本地环境
 在  ~/.vim/bundle/vim-snippets/snippets/python.snippets 头部 添加
 snippet psy
@@ -18,7 +19,7 @@ snippet psl
 在  ~/.vim/bundle/vim-snippets/snippets/_.snippets 头部 添加
 snippet by
 	# by mazcheng on `strftime("%Y-%m-%d")`
-
+```
 update .vimrc
 ```vimrc
 " .vimrc 2017年3月24日10:54:15
